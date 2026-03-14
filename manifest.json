@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "dictionaries": {
+    "en_US": { "name": "English (US)", "source": "en" },
+    "de_DE": { "name": "German", "source": "de" },
+    "pl_PL": { "name": "Polish", "source": "pl" },
+    "it_IT": { "name": "Italian", "source": "it" },
+    "es_ES": { "name": "Spanish", "source": "es" },
+    "fr_FR": { "name": "French", "source": "fr" }
+  }
+}
